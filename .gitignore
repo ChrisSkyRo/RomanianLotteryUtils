@@ -1,0 +1,8 @@
+__pycache__/
+reports/
+queries/
+best_n_systems/
+best_positions_report.txt
+comparison_results.txt
+loto_statistics.txt
+historical_data_backup_*.csv
